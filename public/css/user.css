@@ -1,0 +1,208 @@
+    /* ===== NAVBAR ===== */
+    .school-name {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #f37c1b;
+      letter-spacing: 1px;
+    }
+
+    .school-tagline {
+      font-style: italic;
+      font-size: 0.9rem;
+      margin-top: -5px;
+    }
+
+    .contact-info i {
+      color: #0d6efd;
+      margin-right: 5px;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      color: #000 !important;
+    }
+
+    .nav-link:hover {
+      color: #0d6efd !important;
+    }
+
+    .spmb-btn {
+      background-color: #0d6efd;
+      color: #fff;
+      border-radius: 50%;
+      font-weight: bold;
+      padding: 20px 15px;
+      line-height: 1;
+    }
+
+    .top-bar {
+      border-bottom: 1px solid #ddd;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      position: relative;
+      background: url('../img/bc.jpeg') center center/cover no-repeat;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      color: white;
+      overflow: hidden; 
+    } 
+    
+
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 20px;
+      margin-left: 5%;
+    }
+
+    .hero h1 {
+      font-weight: 800;
+      font-size: 2.8rem;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    /* ===== SAMBUTAN + STATISTIK ===== */
+    .kepala-sekolah-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      padding: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 60px;
+    }
+
+    .kepala-sekolah-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .kepala-sekolah-info img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .kepala-sekolah-text h5 {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .kepala-sekolah-text p {
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .statistik {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .statistik-item h3 {
+      font-weight: 700;
+      font-size: 2rem;
+    }
+
+    .statistik-item p {
+      margin: 0;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+    }
+
+    .btn-selengkapnya {
+      background-color: #0d6efd;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 25px;
+      padding: 8px 20px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .btn-selengkapnya:hover {
+      background-color: #0b5ed7;
+      color: #fff;
+    }
+
+    /* ===== AGENDA ===== */
+    .agenda-section {
+      margin-top: 60px;
+    }
+
+    .agenda-card {
+      background-color: #e9f3fd;
+      border: none;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+
+    .agenda-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .agenda-icon {
+      font-size: 2rem;
+      color: #0d6efd;
+      margin-bottom: 10px;
+    }
+
+    .agenda-card h6 {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .agenda-card p {
+      font-size: 0.9rem;
+      color: #333;
+      margin: 0;
+    }
+
+    hr {
+      margin: 10px 0;
+      opacity: 0.2;
+    }
+
+    @media (max-width: 768px) {
+      .kepala-sekolah-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .kepala-sekolah-info {
+        flex-direction: column;
+      }
+
+      .statistik {
+        gap: 25px;
+      }
+    }
